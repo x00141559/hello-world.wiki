@@ -1,5 +1,5 @@
 ### Defect Management 
-***
+
 
 ## Process  Introduction  
 
@@ -15,7 +15,7 @@ _Software projects should be implemented, tested and controlled._
 ## You will need the following for software defect management
 
 -  Software team
-  -  Tester
+  - Tester
   -  Programmer
 -  Project Manager
 -  Business Consultant
@@ -23,7 +23,13 @@ _Software projects should be implemented, tested and controlled._
 +  Investments
 +  Equipment
 
+**Reasons to test**
+ 1.  Saves Money
+ 2.  Saves Time  
 
+ 
+| helloo |
+|----------------|
 DEFECT MANAGEMENT PROCESS
  Defect can be defined as an unexpected behavior of the software. No software exists without a defect or a bug. The elimination of bugs from the software depends upon the efficiency of testing done on the software. A defcet is basically the difference between the expected result and the actual result.
 In-text: (Intense Testing, 2017)
